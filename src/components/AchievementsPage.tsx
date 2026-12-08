@@ -7,6 +7,7 @@ import azureCert from '../assets/Course certificate/AZURE.png';
 import udemyCert from '../assets/Course certificate/udemy.png';
 import riftImg from '../assets/rift_Hackathon.jpeg';
 import dogfoodImg from '../assets/DogFood2026_Certificate.png';
+import argusCertImg from '../assets/Argus/WhatsApp Image 2026-12-08 at 8.40.07 AM.jpeg';
 
 // Icons
 const ArrowLeft = () => (
@@ -114,6 +115,36 @@ export default function AchievementsPage({ onBack }: Props) {
                 <div className="mt-auto flex">
                     <span className="inline-flex items-center justify-center px-6 py-2.5 rounded-full text-sm font-bold border shadow-sm tracking-wide badge-shimmer" style={{ backgroundColor: 'var(--tag-bg)', color: 'var(--text-primary)', borderColor: 'var(--border-color)' }}>
                         DogFood 2026 · 3rd of 194 · $350 Prize
+                    </span>
+                </div>
+            </div>
+        </motion.div>
+
+        {/* Card 1c - Wide Card (DataOps Innovation Hackathon 2026) */}
+        <motion.div
+            initial={{ opacity: 0, x: -50 }}
+            whileInView={{ opacity: 1, x: 0 }}
+            viewport={{ once: true, margin: "-50px" }}
+            transition={{ duration: 0.6, delay: 0.1 }}
+            className="flex flex-col md:flex-row items-stretch gap-6 md:gap-10 rounded-[32px] p-6 md:p-8 shadow-2xl backdrop-blur-md relative"
+            style={{ backgroundColor: 'var(--card-bg)', border: '1px solid rgba(255,215,0,0.3)', boxShadow: '0 0 20px rgba(255,215,0,0.3)' }}
+        >
+            <div
+              className="w-full md:w-1/2 flex items-center justify-center rounded-[24px] overflow-hidden shadow-inner trophy-float"
+              role="button"
+              style={{ backgroundColor: '#0a0e1a' }}
+              onClick={() => setSelectedCert(argusCertImg)}
+            >
+                <img src={argusCertImg} loading="lazy" decoding="async" alt="DataOps Innovation Hackathon 2026 certificate, 1st Runner-Up" className="w-full h-[300px] md:h-[450px] object-contain hover:scale-105 transition-transform duration-700 ease-in-out" />
+            </div>
+            <div className="w-full md:w-1/2 py-4 md:py-8 flex flex-col justify-center">
+                <h2 className="text-3xl md:text-4xl font-extrabold mb-5 leading-tight flex flex-wrap items-center gap-3" style={{ color: 'var(--text-primary)' }}>2nd Place — DataOps Innovation Hackathon 2026</h2>
+                <p className="text-base md:text-lg leading-relaxed mb-8 opacity-90" style={{ color: 'var(--text-secondary)' }}>
+                    Finished 2nd and received the 1st Runner-Up certificate at the DataOps Innovation Hackathon 2026, run by DataOps Pvt. Ltd. with Hackthecore. Built ARGUS, a security testing agent that runs real tools like nmap, Nikto and OWASP ZAP and asks a human before any risky step, with team Binary Builders. Received a ₹10,000 prize.
+                </p>
+                <div className="mt-auto flex">
+                    <span className="inline-flex items-center justify-center px-6 py-2.5 rounded-full text-sm font-bold border shadow-sm tracking-wide badge-shimmer" style={{ backgroundColor: 'var(--tag-bg)', color: 'var(--text-primary)', borderColor: 'var(--border-color)' }}>
+                        DataOps Innovation Hackathon 2026 · 2nd Place · ₹10,000 Prize
                     </span>
                 </div>
             </div>

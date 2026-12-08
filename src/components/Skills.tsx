@@ -76,6 +76,7 @@ const DOMAINS = [
       { name: 'JavaScript', icon: 'javascript/javascript-original.svg' },
       { name: 'TypeScript', icon: 'typescript/typescript-original.svg' },
       { name: 'Python', icon: 'python/python-original.svg' },
+      { name: 'C++', icon: 'cplusplus/cplusplus-original.svg' },
       { name: 'SQL', icon: 'mysql/mysql-original.svg' },
       { name: 'HTML/CSS', icon: 'html5/html5-original.svg' }
     ]
@@ -90,6 +91,9 @@ const DOMAINS = [
       { name: 'React', icon: 'react/react-original.svg' },
       { name: 'Node.js', icon: 'nodejs/nodejs-original.svg' },
       { name: 'Express.js', icon: 'express/express-original.svg' },
+      { name: 'FastAPI', icon: 'fastapi/fastapi-original.svg' },
+      { name: 'Socket.io', icon: 'socketio/socketio-original.svg' },
+      { name: 'Electron', icon: 'electron/electron-original.svg' },
       { name: 'REST APIs' },
       { name: 'GraphQL', icon: 'graphql/graphql-plain.svg' },
       { name: 'JWT/Auth' },
@@ -116,6 +120,7 @@ const DOMAINS = [
       { name: 'Linux', icon: 'linux/linux-original.svg' },
       { name: 'CI/CD', icon: 'githubactions/githubactions-original.svg' },
       { name: 'Supabase', icon: 'supabase/supabase-original.svg' },
+      { name: 'SQLite', icon: 'sqlite/sqlite-original.svg' },
       { name: 'Kafka', icon: 'apachekafka/apachekafka-original.svg' },
       { name: 'Jenkins', icon: 'jenkins/jenkins-original.svg' },
       { name: 'Tomcat', icon: 'tomcat/tomcat-original.svg' },
@@ -136,6 +141,7 @@ const DOMAINS = [
       { name: 'Pandas', icon: 'pandas/pandas-original.svg' },
       { name: 'PyTorch', icon: 'pytorch/pytorch-original.svg' },
       { name: 'Kaggle', icon: 'kaggle/kaggle-original.svg' },
+      { name: 'LLM agents' },
       { name: 'APIs', icon: '/icons/api.svg' }
     ]
   },
@@ -174,7 +180,13 @@ const DOMAINS = [
       { name: 'Swagger', icon: 'swagger/swagger-original.svg' },
       { name: 'Web3.js', icon: 'web3js/web3js-original.svg' },
       { name: 'MetaMask', icon: '/icons/metamask.svg' },
-      { name: 'Keycloak', icon: 'https://cdn.simpleicons.org/keycloak/9ca3af' }
+      { name: 'Keycloak', icon: 'https://cdn.simpleicons.org/keycloak/9ca3af' },
+      { name: 'pytest', icon: 'pytest/pytest-original.svg' },
+      { name: 'Vitest', icon: 'vitest/vitest-original.svg' },
+      { name: 'Playwright', icon: 'playwright/playwright-original.svg' },
+      { name: 'nmap' },
+      { name: 'OWASP ZAP' },
+      { name: 'Nikto' }
     ]
   }
 ];
@@ -213,17 +225,17 @@ export default function Skills() {
             style={{ backgroundColor: 'var(--card-bg)', borderColor: 'var(--border-color)' }}
           >
             <div className="flex flex-col text-center">
-              <span className="text-[16px] md:text-xl font-bold" style={{ color: 'var(--text-primary)' }}><CountUpStat end={40} suffix="+" /></span>
+              <span className="text-[16px] md:text-xl font-bold" style={{ color: 'var(--text-primary)' }}><CountUpStat end={50} suffix="+" /></span>
               <span className="text-[9px] md:text-[10px] uppercase tracking-wider font-bold whitespace-nowrap" style={{ color: 'var(--text-secondary)' }}>Technologies</span>
             </div>
             <div className="w-[1px] h-10 bg-slate-200 dark:bg-white/10 shrink-0" />
             <div className="flex flex-col text-center">
-              <span className="text-[16px] md:text-xl font-bold" style={{ color: 'var(--text-primary)' }}><CountUpStat end={5} /></span>
+              <span className="text-[16px] md:text-xl font-bold" style={{ color: 'var(--text-primary)' }}><CountUpStat end={6} /></span>
               <span className="text-[9px] md:text-[10px] uppercase tracking-wider font-bold whitespace-nowrap" style={{ color: 'var(--text-secondary)' }}>Domains</span>
             </div>
             <div className="w-[1px] h-10 bg-slate-200 dark:bg-white/10 shrink-0" />
             <div className="flex flex-col text-center">
-              <span className="text-[16px] md:text-xl font-bold" style={{ color: 'var(--text-primary)' }}><CountUpStat end={10} suffix="+" /></span>
+              <span className="text-[16px] md:text-xl font-bold" style={{ color: 'var(--text-primary)' }}><CountUpStat end={15} suffix="+" /></span>
               <span className="text-[9px] md:text-[10px] uppercase tracking-wider font-bold whitespace-nowrap" style={{ color: 'var(--text-secondary)' }}>Projects Built</span>
             </div>
           </motion.div>

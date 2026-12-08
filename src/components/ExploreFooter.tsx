@@ -5,7 +5,7 @@ import { db } from '../firebase';
 import logoImg from '../assets/logo.png';
 import dogfoodImg from '../assets/DogFood2026_Certificate.png';
 import pandoraImg from '../assets/Pandora.png';
-import riftImg from '../assets/rift_Hackathon.jpeg';
+import argusImg from '../assets/Argus/WhatsApp Image 2026-12-08 at 8.40.07 AM.jpeg';
 
 type Page = 'home' | 'achievements' | 'mylinks' | 'guestbook';
 
@@ -36,6 +36,16 @@ const WINS = [
     sub: 'Ranked 3rd out of 194 entries with Broadsheet, a hackathon judging platform, scoring 4.428 out of 5.'
   },
   {
+    key: 'argus',
+    short: 'DataOps',
+    image: argusImg,
+    fit: 'contain' as const,
+    label: '2nd place · 1st Runner-Up',
+    big: '₹10,000',
+    name: 'DataOps Innovation Hackathon 2026',
+    sub: 'Placed 2nd and won ₹10,000 with ARGUS, a security testing agent that runs real tools and waits for a human to approve risky steps.'
+  },
+  {
     key: 'pandora',
     short: 'Pandora',
     image: pandoraImg,
@@ -44,16 +54,6 @@ const WINS = [
     big: 'BEST SOLUTION',
     name: 'Pandora Hackathon',
     sub: 'Certificate of Appreciation for Best Solution in the AI for Smart Cities theme at BSIOTR JSPM.'
-  },
-  {
-    key: 'rift',
-    short: 'RIFT',
-    image: riftImg,
-    fit: 'contain' as const,
-    label: '24-hour hackathon',
-    big: 'TOP 11',
-    name: 'RIFT Hackathon 2026',
-    sub: 'Ranked in the top 11 teams at a 24-hour hackathon run by Vesdiam Technologies.'
   }
 ];
 
@@ -139,7 +139,7 @@ export default function ExploreFooter({ onNavigate }: ExploreFooterProps) {
                 Achievements
               </h3>
               <span className="hidden sm:inline text-[11px] font-bold tracking-widest uppercase px-3 py-1 rounded-full border border-slate-300 dark:border-white/10 text-slate-500 dark:text-slate-400">
-                3× hackathon winner
+                4× hackathon winner
               </span>
             </div>
 

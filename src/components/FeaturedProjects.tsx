@@ -100,6 +100,48 @@ import voyagoImg5 from '../assets/Voyago/cancel-refund.jpg';
 import voyagoImg6 from '../assets/Voyago/live-tracking.jpg';
 import voyagoImg7 from '../assets/Voyago/admin-dashboard.jpg';
 
+// ARGUS Images
+import argusImg1 from '../assets/Argus/WhatsApp Image 2026-12-08 at 8.40.06 AM.jpeg';
+import argusImg2 from '../assets/Argus/WhatsApp Image 2026-12-08 at 8.40.06 AM (1).jpeg';
+import argusImg3 from '../assets/Argus/WhatsApp Image 2026-12-08 at 8.40.07 AM (1).jpeg';
+import argusCert from '../assets/Argus/WhatsApp Image 2026-12-08 at 8.40.07 AM.jpeg';
+import argusWinners from '../assets/Argus/WhatsApp Image 2026-12-08 at 8.42.10 AM.jpeg';
+
+// CrossRoads Images
+import crossImg1 from '../assets/CrossRoads/01-welcome.png';
+import crossImg2 from '../assets/CrossRoads/02-options.png';
+import crossImg3 from '../assets/CrossRoads/04-session.png';
+import crossImg4 from '../assets/CrossRoads/05-results-verdict.png';
+import crossImg5 from '../assets/CrossRoads/06-results-timeline.png';
+import crossImg6 from '../assets/CrossRoads/07-results-moments.png';
+import crossImg7 from '../assets/CrossRoads/08-results-numbers.png';
+import crossImg8 from '../assets/CrossRoads/09-dark-mode.png';
+import crossImg9 from '../assets/CrossRoads/10-my-decisions.png';
+
+// Citewarden Images
+import citeImg1 from '../assets/Citewarden/dashboard-control-room.png';
+import citeImg2 from '../assets/Citewarden/dashboard-brief.png';
+import citeImg3 from '../assets/Citewarden/dashboard-library.png';
+import citeImg4 from '../assets/Citewarden/dashboard-quarantine.png';
+import citeImg5 from '../assets/Citewarden/dashboard-safety.png';
+
+// Hisaab-AI Images
+import hisaabImg1 from '../assets/HisaabAI/landing.png';
+
+// TeamUp Images
+import teamImg1 from '../assets/TeamUp/landing.png';
+
+// Continuum Images
+import contImg1 from '../assets/Continuum/01-ledger.png';
+import contImg2 from '../assets/Continuum/02-conflict.png';
+import contImg3 from '../assets/Continuum/03-conflict-settled.png';
+import contImg4 from '../assets/Continuum/04-privacy.png';
+import contImg5 from '../assets/Continuum/06-published-v2.png';
+import contImg6 from '../assets/Continuum/07-successor-what-changed.png';
+import contImg7 from '../assets/Continuum/08-leaver-answer.png';
+import contImg8 from '../assets/Continuum/09-audit.png';
+
+
 type ProjectCategory = 'Full Stack' | 'Backend' | 'Java/Spring Boot' | 'AI/ML' | 'Security' | 'Web App' | 'Hackathon';
 
 interface Project {
@@ -127,6 +169,7 @@ interface Project {
   snapshots?: string[];
   architectureImg?: string;
   featured?: boolean;
+  onlyInFilters?: boolean;
   highlights?: { icon: 'trophy' | 'users' | 'clock'; text: string }[];
   collage?: string[];
 }
@@ -188,8 +231,7 @@ const PROJECTS: Project[] = [
       "Ships with an automated test suite covering role isolation, deadlines, normalization math, voting, webhooks and the full event lifecycle",
       "Starts with a single docker compose up, which runs migrations and seeds demo data, and is deployed live on Railway"
     ],
-    githubUrl: "https://github.com/PawanBhandari03/DogFood-HackaThon",
-    liveUrl: "https://dogfood-hackathon-production.up.railway.app",
+    githubUrl: "https://github.com/PawanBhandari03/BroadSheet",
     snapshots: [bsImg1, bsImg2, bsImg3, bsImg4, bsImg5, bsImg6, bsImg7, bsImg8],
     architectureImg: bsImg1,
     featured: true,
@@ -201,34 +243,68 @@ const PROJECTS: Project[] = [
     ]
   },
   {
-    id: "02",
-    categories: ["Full Stack", "Backend", "AI/ML", "Hackathon"],
-    displayCategory: "AI WELFARE PLATFORM",
-    title: "BharatSahayak",
-    shortDesc: "AI-powered government scheme discovery platform delivering personalized welfare recommendations through WhatsApp and voice calls.",
-    modalSubtitle: "AI-powered welfare companion identifying and delivering personalized scheme recommendations via WhatsApp and voice calls.",
-    tags: ["React", "Node.js", "Express", "Supabase", "Mistral AI", "Twilio", "Tailwind CSS"],
-    modalTags: ["React", "Node.js", "Express.js", "Supabase", "Mistral AI", "Twilio WhatsApp API", "Twilio Voice API", "Tailwind CSS", "REST APIs", "Vercel", "Render"],
-    imageSrc: bharatImg1,
-    problem: "₹2.6 lakh crore in government welfare benefits go unclaimed every year in India. Not because the money isn't there — but because millions of eligible citizens such as farmers, widows, students, and low-income families simply do not know these schemes exist. Existing government portals are complex, English-first, and often require smartphones, internet access, and digital literacy that many rural citizens lack.",
-    solution: "BharatSahayak is an AI-powered welfare companion that identifies every government scheme a citizen qualifies for and proactively delivers personalized recommendations through WhatsApp or voice calls on any phone.\n\nNo app download. No internet dependency. No technical knowledge required.\n\nUsers can simply send a WhatsApp message or make a phone call in Hindi, Marathi, or English. The AI understands their profile, analyzes eligibility criteria, recommends relevant schemes, and provides information about benefits, required documents, and application deadlines automatically.",
+    id: "12",
+    categories: ["Security", "AI/ML", "Backend", "Full Stack", "Hackathon"],
+    displayCategory: "CYBER SECURITY · TESTING AGENT",
+    title: "ARGUS",
+    shortDesc: "Security testing agent that plans an authorized penetration test, runs real tools like nmap, Nikto and OWASP ZAP, removes false alarms and writes a PDF report. Risky steps wait for a person to approve them.",
+    modalSubtitle: "Runs an authorized security test from the first scan to a finished report, and asks a person before any risky step.",
+    tags: ["Python", "FastAPI", "Docker", "nmap", "OWASP ZAP", "Nikto", "SQLite"],
+    modalTags: ["Python 3.11", "FastAPI", "SQLite", "Docker Compose", "nmap", "Nikto", "OWASP ZAP", "Metasploit (read-only)", "reportlab", "pytest", "Gemini or Claude (optional)"],
+    imageSrc: argusImg1,
+    problem: "A security test produces long lists of tool output. The same issue shows up in several tools, some findings are false alarms, and a tool that runs on its own can hit systems it should never touch. Teams need a report they can trust and a record of exactly what was done.",
+    solution: "ARGUS is a FastAPI agent with a plain JavaScript interface. A scope guard written as ordinary code checks every target and tool before anything runs, and the default answer is no. The agent shows its plan and waits for approval, then picks each next step from what it has found so far and writes down why. Findings from nmap, Nikto and OWASP ZAP are merged, re-checked with a safe request, ranked and written into a PDF.",
     features: [
-      "Multilingual WhatsApp Assistant: Provides personalized scheme recommendations, eligibility checks, document guidance, and application support through WhatsApp in Hindi, Marathi, and English.",
-      "Zero Internet Call Bot: AI-powered voice assistant that communicates with users in Hindi and Marathi through regular phone calls, enabling access for users with basic phones.",
-      "Life Timeline AI: Predicts future government schemes a user may become eligible for based on age, occupation, income, and changing life events.",
-      "Smart Deadline Alerts & Lost Benefit Detector: Tracks application deadlines, sends reminders before expiry, and identifies welfare benefits that users may have missed during previous years.",
-      "Benefit Wallet: Calculates the total value of eligible schemes and presents the user's complete welfare entitlement in a single dashboard."
+      "A scope guard in plain code, not AI: out-of-scope targets get no traffic, and a kill switch stops everything",
+      "Decision Cards record what the agent saw, the options it had and why it chose one",
+      "Duplicate findings from different tools are merged, and a Confidence Ledger gives each one a score from 0 to 100 with written reasons",
+      "Safe one-request checks refute false alarms, such as HSTS reported on a site that only serves plain HTTP",
+      "Risky steps, like an active ZAP scan, wait for a named person to approve them",
+      "A PDF report with ranked findings, evidence, fixes, limits and a hash-chained audit trail"
     ],
     outcomes: [
-      "BharatSahayak addresses the welfare awareness gap affecting millions of Indian citizens by making government schemes accessible through familiar communication channels.",
-      "The platform targets over 800 million people covered under various welfare programs, helping improve accessibility, awareness, and benefit utilization among rural and underserved communities.",
-      "Improved accessibility for users with low digital literacy.",
-      "Enabled welfare access through voice and regional languages."
+      "Placed 2nd at the DataOps Innovation Hackathon 2026 and received the 1st Runner-Up certificate, as team Binary Builders with Rahul Bramhankar",
+      "46 unit tests pass, and a live run against a local Docker lab of deliberately vulnerable apps passed 99 of 100 checks",
+      "Works with no API key. The optional Gemini or Claude layer can only rank actions that the code has already produced, so it cannot invent a step"
     ],
-    githubUrl: "https://github.com/PawanBhandari03/BharatSahayak",
-    liveUrl: "https://bharat-sahayak-one.vercel.app",
-    snapshots: [bharatImg2, bharatImg3, bharatImg4, bharatImg5, bharatImg6, bharatImg7],
-    architectureImg: bharatImg1
+    githubUrl: "https://github.com/PawanBhandari03/ARGUS",
+    snapshots: [argusImg1, argusImg2, argusImg3, argusWinners],
+    architectureImg: argusImg1,
+    featured: true,
+    collage: [argusCert, argusImg2, argusImg1],
+    highlights: [
+      { icon: 'trophy', text: '2nd Place, DataOps Innovation Hackathon 2026' },
+      { icon: 'clock', text: '48-hour hackathon with 4 rounds' }
+    ]
+  },
+  {
+    id: "13",
+    categories: ["Full Stack", "Web App"],
+    displayCategory: "DESKTOP APP · WELLNESS",
+    title: "CrossRoads",
+    shortDesc: "Desktop app for hard choices. It reads your pulse through the webcam while you picture each of two options, then shows where your body reacted.",
+    modalSubtitle: "A mirror for a decision, not a verdict. Your pulse and blinks are measured while you imagine each option twice.",
+    tags: ["Electron", "JavaScript", "Presage SmartSpectra SDK", "GitHub Actions"],
+    modalTags: ["Electron 45", "JavaScript", "Presage SmartSpectra SDK 3.5", "Node.js", "GitHub Actions", "Windows installer"],
+    imageSrc: crossImg1,
+    problem: "When you are stuck between two options, thinking in circles rarely helps. A body reaction can be a useful second input, but a single reading is easy to misread. Pulse drifts over a few minutes, so a simple before and after comparison gives a false answer.",
+    solution: "CrossRoads guides you through short scenes for each option, twice, in a mirrored order (A, B, B, A), while the Presage SmartSpectra SDK reads your pulse from the camera. It compares the two options with each other, not with a calm baseline, and only names a calmer option when both rounds agree. Otherwise it says there is no clear winner.",
+    features: [
+      "A four minute session with a camera check first, a live pulse line and a prompt every 10 seconds to help you picture the option",
+      "A results screen with a pulse chart, the moments your body reacted, per-visit numbers and reflection questions",
+      "My decisions keeps every check on your own computer, so you can later compare what you chose with what your body showed",
+      "A sample you can try with no camera and no API key, which replays a real recorded session"
+    ],
+    outcomes: [
+      "Tested against its own mistakes: a tea versus coffee control first produced a fake difference, which led to the A, B, B, A design. Across seven sessions it named a calmer option twice and said no clear winner five times",
+      "Never saves or uploads video. It stores only the two options, timings and numbers, locally, with a delete-everything button",
+      "Packaged as a Windows installer and portable build, with tests running in GitHub Actions"
+    ],
+    githubUrl: "https://github.com/PawanBhandari03/smartspectra-challenge",
+    liveUrl: "https://github.com/PawanBhandari03/smartspectra-challenge/releases/latest",
+    liveUrlText: "Download for Windows",
+    snapshots: [crossImg4, crossImg2, crossImg3, crossImg1, crossImg5, crossImg6, crossImg7, crossImg8, crossImg9],
+    architectureImg: crossImg1
   },
   {
     id: "04",
@@ -259,6 +335,35 @@ const PROJECTS: Project[] = [
     architectureImg: evImg1
   },
   {
+    id: "14",
+    categories: ["AI/ML", "Backend", "Security", "Full Stack"],
+    displayCategory: "AI AGENT · RESEARCH",
+    title: "Citewarden",
+    shortDesc: "Unattended research agent that finds new papers, writes notes where code checks every quote, flags retracted papers in your library and ignores hidden instructions in files.",
+    modalSubtitle: "Watches your field and guards your library. The model proposes, and plain code decides.",
+    tags: ["Python", "FastAPI", "pytest", "Gemini", "Crossref", "arXiv"],
+    modalTags: ["Python 3.11", "FastAPI", "httpx", "pypdf", "pytest", "Gemini", "Groq", "arXiv API", "Crossref API", "Render"],
+    imageSrc: citeImg2,
+    problem: "Researchers keep reading lists and cite papers for months. Meanwhile papers get retracted, corrected or replaced, and new work keeps appearing. Tools handle one piece each, and none is built to survive hostile input such as a file with hidden instructions.",
+    solution: "Citewarden runs by itself on a schedule. It reads an inbox of alerts, pages and PDFs, finds new papers on your topics, scores them, and writes notes where every claim has to quote the abstract. The model only returns JSON proposals. Plain code checks each quote, applies the thresholds and decides whether an action is allowed, asks for approval or is denied.",
+    features: [
+      "Every note claim must quote the abstract, and code deletes any claim whose quote it cannot verify",
+      "Re-checks the whole library for retractions, corrections and newer versions, using Crossref and Retraction Watch data",
+      "Reads due dates from emails and notes, writes confirmed ones to a calendar file and flags conflicting dates instead of guessing",
+      "Treats every incoming file as hostile: hidden text is cut out before a model sees it, and a kill switch latches once tripped",
+      "A control room dashboard shows each action with its policy verdict, and a weekly brief waits in an approval queue before it is emailed"
+    ],
+    outcomes: [
+      "53 automated tests pass, and all 20 files of the hackathon's trap pack were run with 0 leaks",
+      "Live demo deployed on Render, and the whole project runs for $0 on free model tiers, with a fallback from Gemini to Groq to a mock model",
+      "Caught a paper retracted by its publisher on Crossref that Zotero had not flagged, naming both data sources"
+    ],
+    githubUrl: "https://github.com/PawanBhandari03/Citewarden",
+    liveUrl: "https://citewarden.onrender.com",
+    snapshots: [citeImg2, citeImg1, citeImg3, citeImg4, citeImg5],
+    architectureImg: citeImg2
+  },
+  {
     id: "03",
     categories: ["AI/ML", "Full Stack", "Backend", "Hackathon"],
     displayCategory: "AI SYSTEM",
@@ -286,86 +391,119 @@ const PROJECTS: Project[] = [
     architectureImg: agriImg3
   },
   {
-    id: "06",
-    categories: ["Full Stack", "Backend", "Java/Spring Boot"],
-    displayCategory: "JAVA · BACKEND",
-    title: "E-Commerce Application",
-    shortDesc: "Full-stack e-commerce platform with Spring Boot REST API, product management, image upload, cart support and search filtering.",
-    modalSubtitle: "Full-stack e-commerce platform with Spring Boot REST API, product management, cart support and search filtering.",
-    tags: ["Java", "Spring Boot", "Spring Data JPA", "React", "H2 Database", "REST APIs", "Maven"],
-    imageSrc: ecomImg1,
-    problem: "Building a scalable e-commerce backend requires handling complex operations like product inventory, image management, cart functionality and search filtering — all through clean, well-structured REST APIs that a frontend can consume reliably.",
-    solution: "Built a full-stack e-commerce application with a Spring Boot backend providing complete REST APIs for product management, image upload, stock tracking and cart operations. The React frontend consumes these APIs to deliver a complete shopping experience.",
+    id: "15",
+    categories: ["Full Stack", "Backend", "AI/ML", "Security", "Hackathon"],
+    displayCategory: "FULL STACK · KNOWLEDGE HANDOVER",
+    title: "Continuum",
+    shortDesc: "Rebuilds a project's state from its repo, chat, notes and issues so a handover shows its sources. Every claim cites where it came from and how well it is backed.",
+    modalSubtitle: "Project handovers that show their work, for small teams where people rotate every semester.",
+    tags: ["Next.js", "TypeScript", "FastAPI", "Supabase", "PostgreSQL", "Tailwind CSS"],
+    modalTags: ["Next.js 15", "React 19", "TypeScript", "Tailwind CSS 4", "Python 3.11", "FastAPI", "Supabase Auth", "PostgreSQL (row-level security)", "Playwright", "pytest", "Render", "GitHub Actions"],
+    imageSrc: contImg7,
+    problem: "When someone leaves a project, what they know sits in the repo, chat, notes and issues, and half of it disagrees with the rest. The README says Render while newer commits configure Vercel. The person who takes over cannot tell which is true.",
+    solution: "Continuum builds the current state of a project from those sources. Each statement in the handover cites its source and carries an evidence state. It asks the person who is leaving only about the gaps the evidence cannot fill. The backend is a small explicit FastAPI pipeline with no agent framework, and a plain rules mode takes over if the AI is unavailable.",
     features: [
-      "Complete Product CRUD — create, read, update and delete products with image upload support",
-      "Search and filter APIs — find products by name, category or availability with dynamic queries",
-      "Cart support — add products to cart, manage quantities and handle stock availability checks",
-      "Spring Data JPA with H2 database — clean repository pattern with entity relationships"
+      "Cross-source conflicts become one card showing every side with its source, author, date and quote",
+      "Published versions are frozen with a SHA-256 fingerprint, and the new owner sees only what changed since they last read it",
+      "Detects keys, tokens, UPI IDs, PAN, Aadhaar (checksum validated), IFSC and phone numbers, and holds remarks about people for a reviewer",
+      "Email sign-in, role invitations and Postgres row-level security, so the database enforces who sees what",
+      "A tamper-evident activity log with a Verify integrity button, plus a public-only Guest view"
     ],
     outcomes: [
-      "Built a production-ready REST API architecture following Spring Boot best practices with layered design",
-      "Implemented file handling for product image upload and retrieval within a Spring Boot application",
-      "Delivered a complete full-stack e-commerce solution integrating React frontend with Spring Boot backend"
+      "Built by team Binary Builders for CodeFrontier 2026, Problem 01, with Rahul Bramhankar on the frontend and design",
+      "61 API tests plus browser tests, with a live demo on Render that gives each visitor a private copy of three demo projects",
+      "Rules mode finds all 8 planted facts without AI, and most screens answer in about 0.3 seconds"
     ],
-    githubUrl: "https://github.com/PawanBhandari03/E-Commerce-Website",
-    snapshots: [ecomImg1, ecomImg2, ecomImg3, ecomImg4, ecomImg5],
-    architectureImg: ecomImg1
+    githubUrl: "https://github.com/PawanBhandari03/Continuum",
+    liveUrl: "https://continuum-web-kodb.onrender.com",
+    snapshots: [contImg7, contImg1, contImg2, contImg3, contImg4, contImg5, contImg6, contImg8],
+    architectureImg: contImg7
   },
   {
-    id: "11",
-    categories: ["Full Stack", "Backend", "Java/Spring Boot"],
-    displayCategory: "FULL STACK · TRAVEL PLATFORM",
-    title: "Voyago",
-    shortDesc: "Full-stack travel booking platform for flights, hotels, trains and more, with live flight status, dynamic pricing, refunds and recommendations.",
-    modalSubtitle: "Search and book flights, hotels, holidays and more, with live flight tracking, transparent dynamic pricing, cancellations with refunds, reviews and personalised recommendations.",
-    tags: ["Java", "Spring Boot", "MongoDB", "Next.js", "TypeScript", "Redux", "Tailwind CSS"],
-    modalTags: ["Java 17", "Spring Boot 3", "MongoDB Atlas", "React 19", "Next.js 15", "TypeScript", "Redux Toolkit", "Tailwind CSS", "Docker", "Render", "Vercel"],
-    imageSrc: voyagoImg1,
-    problem: "Planning a trip means juggling separate tools for flights, hotels, trains and cabs, with prices that change without explanation, delays that are hard to follow and refunds that are unclear.",
-    solution: "Built a full-stack platform with a Spring Boot REST API and MongoDB, and a Next.js React front end. One site covers flights, hotels, homestays, holidays, trains, buses, cabs, forex and insurance, with live flight status, explained dynamic pricing, a clear cancellation and refund flow, reviews and personalised recommendations. All data is demo data and no real payment is taken.",
+    id: "17",
+    categories: ["AI/ML", "Backend", "Full Stack", "Hackathon"],
+    displayCategory: "AI AGENT · AGRI MARKETS",
+    title: "Hisaab-AI",
+    shortDesc: "AI back office for India's mandi commission agents. It reads Marathi and Hindi voice notes, chit photos and bank files, then drafts the farmer's payout and reply for one-tap approval.",
+    modalSubtitle: "A Marathi voice note comes in, and a checked payout goes out. A person approves before anything moves money.",
+    tags: ["Python", "Superlinked SIE", "Whisper", "OCR", "Docker", "Render"],
+    modalTags: ["Python", "Superlinked SIE (10 models)", "Whisper large-v3-turbo", "LightOnOCR", "GLiNER2", "bge-m3", "Qwen3 Reranker", "Agmarknet API", "Docker", "Render"],
+    imageSrc: hisaabImg1,
+    problem: "In India's wholesale crop markets, commission agents sell farmers' produce and settle up with each farmer after deducting commission, labour, fees and any advance. Every evening a clerk retypes WhatsApp voice notes, weighbridge slips, handwritten sale notes and bank files into the books, and a wrong name or rate costs someone money.",
+    solution: "Hisaab-AI takes WhatsApp-style messages in Hindi, Marathi and Hinglish, reads each one into typed records, and matches messy names to the farmer and buyer ledger. It checks the deal against the agent's rules and today's government market price, then drafts the payout and a reply in the farmer's language. Every payout is computed by plain code, never by an LLM, and nothing moves until a person approves.",
     features: [
-      "Live flight status: flights move from scheduled to boarding, departed and landed on their own, with delay and gate-change reasons and notifications for customers who follow a flight",
-      "Dynamic pricing: prices follow season, weekend, booking window, demand and time of day, with every adjustment explained, a price history chart with forecast and a 6, 24 or 48 hour price freeze",
-      "Cancellation and refunds: cancel fully or partly with a required reason, a clear refund policy and a tracker showing the refund status and expected date",
-      "Reviews and recommendations: star ratings with text and photos, helpful votes and moderation, plus suggestions from bookings, searches and similar travellers with a Why this? explanation"
+      "Reads voice notes, photos of printed slips and handwriting, PDFs and UPI or bank CSV exports",
+      "Matches the right farmer even with same-name collisions, and asks instead of guessing when it cannot tell",
+      "Checks each sale against today's live market price from Agmarknet and holds it for review if the rate is outside the normal band",
+      "Payout maths (commission, labour, weighing, advance recovery) is plain code with rules in a config file",
+      "Every outgoing message is checked by a guard model and by a check that its numbers match the payout"
     ],
     outcomes: [
-      "Built all five planned features end to end: live flight status, dynamic pricing, cancellation and refunds, reviews and ratings, and personalised recommendations",
-      "Documented with an API reference, data model, architecture notes and a step-by-step testing guide, plus an admin area for flight operations and review moderation",
-      "Deployed with the Spring Boot API in Docker on Render and the Next.js front end on Vercel, backed by MongoDB Atlas"
+      "On a 50-farmer test roster with same-name collisions, farmer matching was right 98% of the time with 0% wrong, and 100% right on an unseen set",
+      "Built for the Infer-a-Thon by Superlinked and GeekRoom, Track 1, as team SoloDolo. Superlinked has permission to republish it as an example",
+      "Deployed live on Render, with a demo video, a pitch deck and a 65-point walkthrough for checking it"
     ],
-    githubUrl: "https://github.com/PawanBhandari03/Voyago",
-    liveUrl: "https://voyago-trips.vercel.app",
-    snapshots: [voyagoImg1, voyagoImg2, voyagoImg3, voyagoImg4, voyagoImg5, voyagoImg6, voyagoImg7],
-    architectureImg: voyagoImg1
+    githubUrl: "https://github.com/PawanBhandari03/Hisaab-AI",
+    liveUrl: "https://hisabai-oiap.onrender.com",
+    snapshots: [hisaabImg1],
+    architectureImg: hisaabImg1
   },
   {
-    id: "05",
-    categories: ["Full Stack", "Backend", "Java/Spring Boot", "Security"],
-    displayCategory: "FULL STACK · CONTENT PLATFORM",
-    title: "BlogNest",
-    shortDesc: "Full-stack content publishing platform with secure authentication, draft management, and content organization.",
-    modalSubtitle: "Modern full-stack blogging platform enabling secure content creation, draft workflows, and category management.",
-    tags: ["Java", "Spring Boot", "Spring Security", "React", "Hibernate", "JWT", "PostgreSQL"],
-    modalTags: ["Java", "Spring Boot", "Spring Security", "React", "Hibernate", "JWT Authentication", "Docker(PostgreSQL)", "REST APIs"],
-    imageSrc: blogImg1,
-    problem: "Many blogging platforms are either overly complex for content creators or lack essential publishing workflows such as draft management, content organization, and secure user authentication. Managing articles, categories, and content efficiently often requires multiple tools, making the publishing process difficult for writers and creators.",
-    solution: "BlogNest is a full-stack content publishing platform that enables users to create, manage, draft, and publish blogs through a secure and intuitive workflow. The platform provides a seamless writing experience while allowing users to organize content using categories and tags.\n\nUsers can securely authenticate themselves, create articles, save drafts, update existing posts, and publish content through a responsive interface powered by React and Spring Boot.",
+    id: "18",
+    categories: ["Full Stack", "Backend", "Hackathon"],
+    displayCategory: "FULL STACK · TEAM FORMATION",
+    title: "TeamUp",
+    shortDesc: "Team formation service for a 10,000-person hackathon. When 50 people click join for the last seat at the same moment, exactly one gets it.",
+    modalSubtitle: "Race-proof team formation with a live board, built for the Hack4Hack Crew Hiring Challenge 2026.",
+    tags: ["Node.js", "Express", "React", "MongoDB", "Socket.io", "Vercel", "Railway"],
+    modalTags: ["Node.js 22", "Express", "MongoDB Atlas (transactions)", "React", "Vite", "Socket.io", "JWT", "Vitest", "Playwright", "GitHub Actions", "Vercel", "Railway"],
+    imageSrc: teamImg1,
+    problem: "When thousands of people form teams at once, two people can click join for the last seat in the same instant. A simple check and update lets both in, and the team ends up over capacity.",
+    solution: "Every join runs inside a MongoDB transaction with a conditional update, so exactly one request commits and the other 49 get a write conflict. Retries are safe through idempotency keys, and the board and team pages update live over WebSockets, with events sent only after the transaction commits.",
     features: [
-      "Secure Authentication System: Implements JWT-based authentication and Spring Security to provide secure user registration, login, and role-based access control.",
-      "Draft & Publishing Workflow: Allows users to save articles as drafts, edit existing content, and publish blogs when ready.",
-      "Categories & Tags Management: Organizes content through categories and tags, making articles easier to manage and discover.",
-      "Content Management Dashboard: Provides users with a dedicated dashboard to create, update, delete, and manage their blog posts.",
-      "Responsive User Experience: Built with React to deliver a modern, responsive interface for seamless content creation and reading across devices."
+      "Teams with min and max size, one team per person, expiring invite codes, leader hand-off, and a team that is deleted when it empties",
+      "A live looking-for-teammates board and team pages over Socket.io, with optimistic UI and rollback",
+      "Teammate suggestions scored by missing-skill coverage and timezone closeness, with the formula shown",
+      "JWT auth, bcrypt, hashed invite codes, rate limits and request validation, plus an audit log written in the same transaction",
+      "A seed script for 10,000 users and 2,000 teams, and a Prometheus metrics endpoint"
     ],
     outcomes: [
-      "BlogNest simplifies the content publishing process by combining secure authentication, structured content management, and an intuitive user experience into a single platform.",
-      "The project demonstrates modern full-stack development practices, including REST API design, authentication, database management, and responsive frontend development.",
-      "Designed a scalable full-stack architecture that supports future enhancements such as comments, user profiles, content recommendations, and role-based publishing workflows."
+      "45 API tests and 5 browser tests run in GitHub Actions, including a 50-way race test and a chaos test that kills the server mid-join and finds 0 integrity violations",
+      "Load test with 100 concurrent users: board p95 of 12 ms on 1 vCPU against a target of 200 ms",
+      "Deployed with the React app on Vercel and the API on Railway, with a one-page design doc and a pitch deck"
     ],
-    githubUrl: "https://github.com/PawanBhandari03/Blog_Platform",
-    snapshots: [blogImg6, blogImg4, blogImg5, blogImg2, blogImg3],
-    architectureImg: blogImg1
+    githubUrl: "https://github.com/PawanBhandari03/TeamUp-Hack4Hack",
+    liveUrl: "https://teamup-three-tau.vercel.app",
+    snapshots: [teamImg1],
+    architectureImg: teamImg1
+  },
+  {
+    id: "02",
+    categories: ["Full Stack", "Backend", "AI/ML", "Hackathon"],
+    displayCategory: "AI WELFARE PLATFORM",
+    title: "BharatSahayak",
+    shortDesc: "AI companion that tells citizens which government schemes they qualify for, on the web and on WhatsApp, in English, Hindi and Marathi.",
+    modalSubtitle: "Version 2, rebuilt for Catalyst Hack 2026 with a shared matching engine, a 50-scheme dataset and a WhatsApp bot.",
+    tags: ["React", "Node.js", "Express", "Supabase", "Mistral AI", "Twilio", "Tailwind CSS"],
+    modalTags: ["React", "Vite", "Tailwind CSS", "Framer Motion", "Node.js", "Express.js", "Supabase (PostgreSQL)", "Mistral AI", "Twilio WhatsApp API", "REST APIs"],
+    imageSrc: bharatImg1,
+    problem: "India runs hundreds of welfare schemes, but many eligible people never claim them. They do not know a scheme exists, the portals are hard to use, and the rules on age, income, occupation, category and state are hard to check by hand. A widow farmer with a keypad phone has no easy way to learn that she qualifies for several schemes at once.",
+    solution: "BharatSahayak turns the check into a short conversation. A citizen answers a few simple questions on the website, or chats on WhatsApp, and gets a list of matching schemes with the amount, the documents to arrange and an official link to apply. One eligibility engine is shared by the website and the WhatsApp bot, so both give the same answer, and a missing answer gives a maybe, never a guess.",
+    features: [
+      "A 3-step web form where only 5 answers are needed, with no Aadhaar number, OTP or password",
+      "Matching runs in the browser, so results appear in under a second even if the AI or database is slow",
+      "A benefit dashboard with matched schemes, amounts and a checklist of documents",
+      "A WhatsApp bot that asks questions in your language and replies with matched schemes in the chat",
+      "AI recommendations from Mistral AI, a scheme dataset of 50 records with official source links, and a validator, drafting script and weekly re-check job to keep it accurate"
+    ],
+    outcomes: [
+      "Built for Catalyst Hack 2026 (Generative AI) as team Binary Builders with Rahul Bramhankar, as the rebuilt version of the earlier BharatSahayak",
+      "Website in English, Hindi and Marathi, with profiles and recommendations saved in Supabase",
+      "31 automated backend tests cover the eligibility engine, the scheme store, the re-check job and WhatsApp reply formatting"
+    ],
+    githubUrl: "https://github.com/PawanBhandari03/BharatSahayak-V2",
+    snapshots: [bharatImg2, bharatImg3, bharatImg4, bharatImg5, bharatImg6, bharatImg7],
+    architectureImg: bharatImg1
   },
   {
     id: "07",
@@ -397,7 +535,93 @@ const PROJECTS: Project[] = [
     architectureImg: honeyImg1
   },
   {
+    id: "11",
+    onlyInFilters: true,
+    categories: ["Full Stack", "Backend", "Java/Spring Boot"],
+    displayCategory: "FULL STACK · TRAVEL PLATFORM",
+    title: "Voyago",
+    shortDesc: "Full-stack travel booking platform for flights, hotels, trains and more, with live flight status, dynamic pricing, refunds and recommendations.",
+    modalSubtitle: "Search and book flights, hotels, holidays and more, with live flight tracking, transparent dynamic pricing, cancellations with refunds, reviews and personalised recommendations.",
+    tags: ["Java", "Spring Boot", "MongoDB", "Next.js", "TypeScript", "Redux", "Tailwind CSS"],
+    modalTags: ["Java 17", "Spring Boot 3", "MongoDB Atlas", "React 19", "Next.js 15", "TypeScript", "Redux Toolkit", "Tailwind CSS", "Docker", "Render", "Vercel"],
+    imageSrc: voyagoImg1,
+    problem: "Planning a trip means juggling separate tools for flights, hotels, trains and cabs, with prices that change without explanation, delays that are hard to follow and refunds that are unclear.",
+    solution: "Built a full-stack platform with a Spring Boot REST API and MongoDB, and a Next.js React front end. One site covers flights, hotels, homestays, holidays, trains, buses, cabs, forex and insurance, with live flight status, explained dynamic pricing, a clear cancellation and refund flow, reviews and personalised recommendations. All data is demo data and no real payment is taken.",
+    features: [
+      "Live flight status: flights move from scheduled to boarding, departed and landed on their own, with delay and gate-change reasons and notifications for customers who follow a flight",
+      "Dynamic pricing: prices follow season, weekend, booking window, demand and time of day, with every adjustment explained, a price history chart with forecast and a 6, 24 or 48 hour price freeze",
+      "Cancellation and refunds: cancel fully or partly with a required reason, a clear refund policy and a tracker showing the refund status and expected date",
+      "Reviews and recommendations: star ratings with text and photos, helpful votes and moderation, plus suggestions from bookings, searches and similar travellers with a Why this? explanation"
+    ],
+    outcomes: [
+      "Built all five planned features end to end: live flight status, dynamic pricing, cancellation and refunds, reviews and ratings, and personalised recommendations",
+      "Documented with an API reference, data model, architecture notes and a step-by-step testing guide, plus an admin area for flight operations and review moderation",
+      "Deployed with the Spring Boot API in Docker on Render and the Next.js front end on Vercel, backed by MongoDB Atlas"
+    ],
+    githubUrl: "https://github.com/PawanBhandari03/Voyago",
+    liveUrl: "https://voyago-trips.vercel.app",
+    snapshots: [voyagoImg1, voyagoImg2, voyagoImg3, voyagoImg4, voyagoImg5, voyagoImg6, voyagoImg7],
+    architectureImg: voyagoImg1
+  },
+  {
+    id: "05",
+    onlyInFilters: true,
+    categories: ["Full Stack", "Backend", "Java/Spring Boot", "Security"],
+    displayCategory: "FULL STACK · CONTENT PLATFORM",
+    title: "BlogNest",
+    shortDesc: "Full-stack content publishing platform with secure authentication, draft management, and content organization.",
+    modalSubtitle: "Modern full-stack blogging platform enabling secure content creation, draft workflows, and category management.",
+    tags: ["Java", "Spring Boot", "Spring Security", "React", "Hibernate", "JWT", "PostgreSQL"],
+    modalTags: ["Java", "Spring Boot", "Spring Security", "React", "Hibernate", "JWT Authentication", "Docker(PostgreSQL)", "REST APIs"],
+    imageSrc: blogImg1,
+    problem: "Many blogging platforms are either overly complex for content creators or lack essential publishing workflows such as draft management, content organization, and secure user authentication. Managing articles, categories, and content efficiently often requires multiple tools, making the publishing process difficult for writers and creators.",
+    solution: "BlogNest is a full-stack content publishing platform that enables users to create, manage, draft, and publish blogs through a secure and intuitive workflow. The platform provides a seamless writing experience while allowing users to organize content using categories and tags.\n\nUsers can securely authenticate themselves, create articles, save drafts, update existing posts, and publish content through a responsive interface powered by React and Spring Boot.",
+    features: [
+      "Secure Authentication System: Implements JWT-based authentication and Spring Security to provide secure user registration, login, and role-based access control.",
+      "Draft & Publishing Workflow: Allows users to save articles as drafts, edit existing content, and publish blogs when ready.",
+      "Categories & Tags Management: Organizes content through categories and tags, making articles easier to manage and discover.",
+      "Content Management Dashboard: Provides users with a dedicated dashboard to create, update, delete, and manage their blog posts.",
+      "Responsive User Experience: Built with React to deliver a modern, responsive interface for seamless content creation and reading across devices."
+    ],
+    outcomes: [
+      "BlogNest simplifies the content publishing process by combining secure authentication, structured content management, and an intuitive user experience into a single platform.",
+      "The project demonstrates modern full-stack development practices, including REST API design, authentication, database management, and responsive frontend development.",
+      "Designed a scalable full-stack architecture that supports future enhancements such as comments, user profiles, content recommendations, and role-based publishing workflows."
+    ],
+    githubUrl: "https://github.com/PawanBhandari03/Blog_Platform",
+    snapshots: [blogImg6, blogImg4, blogImg5, blogImg2, blogImg3],
+    architectureImg: blogImg1
+  },
+  {
+    id: "06",
+    onlyInFilters: true,
+    categories: ["Full Stack", "Backend", "Java/Spring Boot"],
+    displayCategory: "JAVA · BACKEND",
+    title: "E-Commerce Application",
+    shortDesc: "Full-stack e-commerce platform with Spring Boot REST API, product management, image upload, cart support and search filtering.",
+    modalSubtitle: "Full-stack e-commerce platform with Spring Boot REST API, product management, cart support and search filtering.",
+    tags: ["Java", "Spring Boot", "Spring Data JPA", "React", "H2 Database", "REST APIs", "Maven"],
+    imageSrc: ecomImg1,
+    problem: "Building a scalable e-commerce backend requires handling complex operations like product inventory, image management, cart functionality and search filtering — all through clean, well-structured REST APIs that a frontend can consume reliably.",
+    solution: "Built a full-stack e-commerce application with a Spring Boot backend providing complete REST APIs for product management, image upload, stock tracking and cart operations. The React frontend consumes these APIs to deliver a complete shopping experience.",
+    features: [
+      "Complete Product CRUD — create, read, update and delete products with image upload support",
+      "Search and filter APIs — find products by name, category or availability with dynamic queries",
+      "Cart support — add products to cart, manage quantities and handle stock availability checks",
+      "Spring Data JPA with H2 database — clean repository pattern with entity relationships"
+    ],
+    outcomes: [
+      "Built a production-ready REST API architecture following Spring Boot best practices with layered design",
+      "Implemented file handling for product image upload and retrieval within a Spring Boot application",
+      "Delivered a complete full-stack e-commerce solution integrating React frontend with Spring Boot backend"
+    ],
+    githubUrl: "https://github.com/PawanBhandari03/E-Commerce-Website",
+    snapshots: [ecomImg1, ecomImg2, ecomImg3, ecomImg4, ecomImg5],
+    architectureImg: ecomImg1
+  },
+  {
     id: "09",
+    onlyInFilters: true,
     categories: ["Web App", "Hackathon"],
     displayCategory: "FRONTEND · VANILLA JS",
     title: "LingoMaster 2006",
@@ -426,6 +650,7 @@ const PROJECTS: Project[] = [
   },
   {
     id: "08",
+    onlyInFilters: true,
     categories: ["Web App"],
     title: "PawFlix",
     shortDesc: "Movie discovery web app with dynamic data fetching, search and fully responsive UI.",
@@ -462,7 +687,7 @@ export default function FeaturedProjects() {
 
   // Projects the popup arrows move through: same order as shown on the page
   const getNavList = () =>
-    activeFilter === 'All' ? [...featuredProjects, ...gridProjects] : filteredProjects;
+    activeFilter === 'All' ? [...featuredProjects, ...filteredProjects] : filteredProjects;
   const goProject = (dir: 1 | -1) => {
     if (!selectedProject) return;
     const list = getNavList();
@@ -534,13 +759,15 @@ export default function FeaturedProjects() {
   const featuredProjects = PROJECTS.filter(p => p.featured);
   const gridProjects = PROJECTS.filter(p => !p.featured);
 
+  // "All" shows the chosen set. Projects marked onlyInFilters appear only
+  // when a category chip is selected.
   const filteredProjects = gridProjects.filter(p => {
-    if (activeFilter === 'All') return true;
+    if (activeFilter === 'All') return !p.onlyInFilters;
     return p.categories.includes(activeFilter as ProjectCategory);
   });
 
   const getProjectCount = (filter: string) => {
-    if (filter === 'All') return gridProjects.length;
+    if (filter === 'All') return gridProjects.filter(p => !p.onlyInFilters).length;
     return gridProjects.filter(p => p.categories.includes(filter as ProjectCategory)).length;
   };
 
@@ -562,17 +789,17 @@ export default function FeaturedProjects() {
         {/* New Stats Bar */}
         <div className="mt-8 flex flex-row items-center justify-center gap-4 md:gap-16">
           <div className="flex flex-col items-center">
-            <span className="text-[28px] md:text-5xl font-black" style={{ color: 'var(--text-primary)' }}>11</span>
+            <span className="text-[28px] md:text-5xl font-black" style={{ color: 'var(--text-primary)' }}>15+</span>
             <span className="text-[9px] md:text-xs font-bold uppercase tracking-widest mt-1" style={{ color: 'var(--text-secondary)' }}>Projects</span>
           </div>
           <div className="h-8 md:h-10 w-px" style={{ backgroundColor: 'var(--border-color)' }}></div>
           <div className="flex flex-col items-center">
-            <span className="text-[28px] md:text-5xl font-black" style={{ color: 'var(--text-primary)' }}>5</span>
+            <span className="text-[28px] md:text-5xl font-black" style={{ color: 'var(--text-primary)' }}>6</span>
             <span className="text-[9px] md:text-xs font-bold uppercase tracking-widest mt-1" style={{ color: 'var(--text-secondary)' }}>Domains</span>
           </div>
           <div className="h-8 md:h-10 w-px" style={{ backgroundColor: 'var(--border-color)' }}></div>
           <div className="flex flex-col items-center">
-            <span className="text-[28px] md:text-5xl font-black" style={{ color: 'var(--text-primary)' }}>40+</span>
+            <span className="text-[28px] md:text-5xl font-black" style={{ color: 'var(--text-primary)' }}>50+</span>
             <span className="text-[9px] md:text-xs font-bold uppercase tracking-widest mt-1" style={{ color: 'var(--text-secondary)' }}>Technologies</span>
           </div>
         </div>
@@ -681,6 +908,10 @@ export default function FeaturedProjects() {
           )
         })}
       </div>
+
+      <p className="-mt-4 text-sm" style={{ color: 'var(--text-secondary)' }}>
+        Pick a category to see every project in it, including ones not shown under All.
+      </p>
 
       {/* CARD GRID */}
       <motion.div layout className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mt-4">

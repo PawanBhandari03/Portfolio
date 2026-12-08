@@ -2,7 +2,7 @@
 
 # Pawan Bhandari
 
-**Full stack developer from Pune. 3x hackathon winner.**
+**Full stack developer from Pune. 4x hackathon winner.**
 
 [**pawanbhandari.cv**](https://www.pawanbhandari.cv) &nbsp;·&nbsp; [Achievements](https://www.pawanbhandari.cv/achievements) &nbsp;·&nbsp; [Blog](https://www.pawanbhandari.cv/blog) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/pawan-singh-bhandari-5817ab307)
 

@@ -41,6 +41,7 @@ import bharatImg2 from '../assets/BharatSahayak/v2-register.png';
 import bharatImg3 from '../assets/BharatSahayak/v2-schemes.png';
 import bharatImg4 from '../assets/BharatSahayak/v2-journey.png';
 import bharatImg5 from '../assets/BharatSahayak/v2-dashboard.png';
+import bharatImg6 from '../assets/BharatSahayak/v2-whatsapp.jpg';
 
 // BlogNest Images
 import blogImg1 from '../assets/Blog/Screenshot 2026-06-28 160440.png';
@@ -532,7 +533,7 @@ const PROJECTS: Project[] = [
       "31 automated backend tests cover the eligibility engine, the scheme store, the re-check job and WhatsApp reply formatting"
     ],
     githubUrl: "https://github.com/PawanBhandari03/BharatSahayak-V2",
-    snapshots: [bharatImg1, bharatImg2, bharatImg3, bharatImg4, bharatImg5],
+    snapshots: [bharatImg1, bharatImg2, bharatImg3, bharatImg6, bharatImg4, bharatImg5],
     architectureImg: bharatImg1
   },
   {

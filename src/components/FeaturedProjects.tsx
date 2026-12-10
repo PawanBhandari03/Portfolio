@@ -300,7 +300,7 @@ const PROJECTS: Project[] = [
     collage: [argusCert, argusImg2, argusImg1],
     highlights: [
       { icon: 'trophy', text: '2nd Place, DataOps Innovation Hackathon 2026' },
-      { icon: 'clock', text: '48-hour hackathon with 4 rounds' }
+      { icon: 'clock', text: '42-hour build, judged across 4 rounds' }
     ]
   },
   {

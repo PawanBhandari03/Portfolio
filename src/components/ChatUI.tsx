@@ -107,7 +107,7 @@ const INTENTS: Intent[] = [
   {
     name: 'broadsheet',
     keywords: [/\b(broadsheet|dogfood|judging|judge|judges|voting|self-hosted)/],
-    reply: "Broadsheet is a self-hosted hackathon platform I built with my team Binary Builders for the DogFood 2026 hackathon, where it placed 3rd out of 194 entries and won a $350 prize. It handles team submissions, judge scoring that is normalized across judges for fairer rankings, community voting, and a REST API with signed webhooks. It is built with Python, FastAPI, PostgreSQL, SQLAlchemy and Docker, and starts with a single docker compose command."
+    reply: "Broadsheet is a self-hosted hackathon platform I built with my team Binary Builders for the DogFood 2026 hackathon, where it placed 3rd out of 194 entries and won a $350 prize. It handles team submissions, judge scoring that is normalized across judges for fairer rankings, community voting, and a REST API with signed webhooks. It is built with Python, FastAPI, PostgreSQL, SQLAlchemy and Docker, and starts with a single docker compose command. There's a demo video if you want to see it in action."
   },
   {
     name: 'blognest',
@@ -127,12 +127,12 @@ const INTENTS: Intent[] = [
   {
     name: 'crossroads',
     keywords: [/(crossroads|cross roads|smartspectra|presage|pulse|heart rate|electron)/],
-    reply: "CrossRoads is a Windows desktop app for hard choices. While you picture each of two options, twice in an A, B, B, A order, it reads your pulse and blinks through the webcam with the Presage SmartSpectra SDK, then shows where your body reacted. It only names a calmer option when both rounds agree, and it never saves or uploads video. It's built with Electron and JavaScript."
+    reply: "CrossRoads is a Windows desktop app for hard choices. While you picture each of two options, twice in an A, B, B, A order, it reads your pulse and blinks through the webcam with the Presage SmartSpectra SDK, then shows where your body reacted. It only names a calmer option when both rounds agree, and it never saves or uploads video. It's built with Electron and JavaScript. I wrote a dev.to post about it and made a demo video too."
   },
   {
     name: 'citewarden',
     keywords: [/(citewarden|research agent|retract|retraction|arxiv|crossref|agentware|literature)/],
-    reply: "Citewarden is an unattended research agent. It finds new papers on your topics, writes notes where code checks every quote, flags retracted papers in your library, and ignores hidden instructions in files. The model only proposes, and plain code decides what is allowed. It's built with Python and FastAPI, has 53 tests, and has a live demo on Render."
+    reply: "Citewarden is an unattended research agent. It finds new papers on your topics, writes notes where code checks every quote, flags retracted papers in your library, and ignores hidden instructions in files. The model only proposes, and plain code decides what is allowed. It's built with Python and FastAPI, has 53 tests, and has a live demo on Render. I also wrote a dev.to post and a video walkthrough."
   },
   {
     name: 'continuum',
@@ -148,6 +148,16 @@ const INTENTS: Intent[] = [
     name: 'teamup',
     keywords: [/(teamup|team up|hack4hack|last seat|race condition|race-?proof)/],
     reply: "TeamUp is a team formation service for a 10,000-person hackathon. When 50 people click join for the last seat at the same moment, MongoDB transactions make sure exactly one gets it. It has a live board over Socket.io, 45 API tests and 5 browser tests in CI, and a board p95 of 12 ms in a 100-user load test. Stack: Node.js, Express, React, MongoDB, deployed on Vercel and Railway."
+  },
+  {
+    name: 'taskmanager',
+    keywords: [/(task manager|task-manager|todo app|to-do app)/],
+    reply: "Task Manager App is a full-stack task manager with a Spring Boot REST API and a React TypeScript frontend. Tasks live inside task lists, each with a priority and a status, and both parts come with Docker files. Stack: Java, Spring Boot, Spring Data JPA, PostgreSQL, React and TypeScript."
+  },
+  {
+    name: 'newsmag',
+    keywords: [/(news magazine|news-mag|news app|news aggregator)/],
+    reply: "News Magazine is a React site that pulls live articles from a News API, with category filters for Technology, Business, Health, Science, Sports and Entertainment. It needs no backend, and it's deployed on Vercel."
   },
   {
     name: 'projects',

@@ -36,13 +36,11 @@ import agriImg5 from '../assets/Agriguard/e76665bf-a6bf-4998-bc91-fdad0581ab44.j
 
 
 // BharatSahayak Images
-import bharatImg1 from '../assets/BharatSahayak/Screenshot 2026-07-02 211257.png';
-import bharatImg2 from '../assets/BharatSahayak/Screenshot 2026-07-02 211313.png';
-import bharatImg3 from '../assets/BharatSahayak/Screenshot 2026-07-02 211324.png';
-import bharatImg4 from '../assets/BharatSahayak/Screenshot 2026-07-02 211423.png';
-import bharatImg5 from '../assets/BharatSahayak/Screenshot 2026-07-02 211718.png';
-import bharatImg6 from '../assets/BharatSahayak/Screenshot 2026-07-02 211735.png';
-import bharatImg7 from '../assets/BharatSahayak/Screenshot 2026-07-02 211900.png';
+import bharatImg1 from '../assets/BharatSahayak/v2-home.png';
+import bharatImg2 from '../assets/BharatSahayak/v2-register.png';
+import bharatImg3 from '../assets/BharatSahayak/v2-schemes.png';
+import bharatImg4 from '../assets/BharatSahayak/v2-journey.png';
+import bharatImg5 from '../assets/BharatSahayak/v2-dashboard.png';
 
 // BlogNest Images
 import blogImg1 from '../assets/Blog/Screenshot 2026-06-28 160440.png';
@@ -127,9 +125,32 @@ import citeImg5 from '../assets/Citewarden/dashboard-safety.png';
 
 // Hisaab-AI Images
 import hisaabImg1 from '../assets/HisaabAI/landing.png';
+import hisaabImg2 from '../assets/HisaabAI/workspace-case.png';
+import hisaabImg3 from '../assets/HisaabAI/approvals.png';
+import hisaabImg4 from '../assets/HisaabAI/market-prices.png';
+import hisaabImg5 from '../assets/HisaabAI/ledger.png';
 
 // TeamUp Images
 import teamImg1 from '../assets/TeamUp/landing.png';
+import teamImg2 from '../assets/TeamUp/02-board.png';
+import teamImg3 from '../assets/TeamUp/03-matchmaker.png';
+import teamImg4 from '../assets/TeamUp/04-classifieds.png';
+import teamImg5 from '../assets/TeamUp/05-team-page.png';
+import teamImg6 from '../assets/TeamUp/06-mobile.png';
+
+// Task Manager Images
+import taskImg1 from '../assets/Task/Screenshot 2026-06-18 162500.png';
+import taskImg2 from '../assets/Task/Screenshot 2026-06-18 162509.png';
+import taskImg3 from '../assets/Task/Screenshot 2026-06-18 162530.png';
+import taskImg4 from '../assets/Task/Screenshot 2026-06-18 162536.png';
+import taskImg5 from '../assets/Task/Screenshot 2026-06-18 162542.png';
+
+// News Magazine Images
+import newsImg1 from '../assets/News/Screenshot 2026-06-17 114210.png';
+import newsImg2 from '../assets/News/Screenshot 2026-06-17 114222.png';
+import newsImg3 from '../assets/News/Screenshot 2026-06-17 114235.png';
+import newsImg4 from '../assets/News/Screenshot 2026-06-17 123323.png';
+import newsImg5 from '../assets/News/Screenshot 2026-06-17 123434.png';
 
 // Continuum Images
 import contImg1 from '../assets/Continuum/01-ledger.png';
@@ -140,6 +161,7 @@ import contImg5 from '../assets/Continuum/06-published-v2.png';
 import contImg6 from '../assets/Continuum/07-successor-what-changed.png';
 import contImg7 from '../assets/Continuum/08-leaver-answer.png';
 import contImg8 from '../assets/Continuum/09-audit.png';
+import contImg9 from '../assets/Continuum/Screenshot 2026-12-10 092307.png';
 
 
 type ProjectCategory = 'Full Stack' | 'Backend' | 'Java/Spring Boot' | 'AI/ML' | 'Security' | 'Web App' | 'Hackathon';
@@ -166,6 +188,8 @@ interface Project {
   liveUrl?: string;
   liveUrlText?: string;
   pptUrl?: string;
+  videoUrl?: string;
+  blogUrl?: string;
   snapshots?: string[];
   architectureImg?: string;
   featured?: boolean;
@@ -232,6 +256,7 @@ const PROJECTS: Project[] = [
       "Starts with a single docker compose up, which runs migrations and seeds demo data, and is deployed live on Railway"
     ],
     githubUrl: "https://github.com/PawanBhandari03/BroadSheet",
+    videoUrl: "https://youtu.be/9lfD1Xg2qcQ",
     snapshots: [bsImg1, bsImg2, bsImg3, bsImg4, bsImg5, bsImg6, bsImg7, bsImg8],
     architectureImg: bsImg1,
     featured: true,
@@ -303,6 +328,8 @@ const PROJECTS: Project[] = [
     githubUrl: "https://github.com/PawanBhandari03/smartspectra-challenge",
     liveUrl: "https://github.com/PawanBhandari03/smartspectra-challenge/releases/latest",
     liveUrlText: "Download for Windows",
+    videoUrl: "https://youtu.be/LcIS7BVOTJ0",
+    blogUrl: "https://dev.to/pawan003/crossroads-a-mirror-not-a-verdict-exploring-difficult-decisions-with-smartspectra-2pck",
     snapshots: [crossImg4, crossImg2, crossImg3, crossImg1, crossImg5, crossImg6, crossImg7, crossImg8, crossImg9],
     architectureImg: crossImg1
   },
@@ -343,7 +370,7 @@ const PROJECTS: Project[] = [
     modalSubtitle: "Watches your field and guards your library. The model proposes, and plain code decides.",
     tags: ["Python", "FastAPI", "pytest", "Gemini", "Crossref", "arXiv"],
     modalTags: ["Python 3.11", "FastAPI", "httpx", "pypdf", "pytest", "Gemini", "Groq", "arXiv API", "Crossref API", "Render"],
-    imageSrc: citeImg2,
+    imageSrc: citeImg1,
     problem: "Researchers keep reading lists and cite papers for months. Meanwhile papers get retracted, corrected or replaced, and new work keeps appearing. Tools handle one piece each, and none is built to survive hostile input such as a file with hidden instructions.",
     solution: "Citewarden runs by itself on a schedule. It reads an inbox of alerts, pages and PDFs, finds new papers on your topics, scores them, and writes notes where every claim has to quote the abstract. The model only returns JSON proposals. Plain code checks each quote, applies the thresholds and decides whether an action is allowed, asks for approval or is denied.",
     features: [
@@ -360,8 +387,10 @@ const PROJECTS: Project[] = [
     ],
     githubUrl: "https://github.com/PawanBhandari03/Citewarden",
     liveUrl: "https://citewarden.onrender.com",
-    snapshots: [citeImg2, citeImg1, citeImg3, citeImg4, citeImg5],
-    architectureImg: citeImg2
+    videoUrl: "https://youtu.be/YaaHIXOcMrE",
+    blogUrl: "https://dev.to/pawan003/my-agents-log-said-the-attack-was-removed-it-wasnt-471d",
+    snapshots: [citeImg1, citeImg2, citeImg3, citeImg4, citeImg5],
+    architectureImg: citeImg1
   },
   {
     id: "03",
@@ -399,7 +428,7 @@ const PROJECTS: Project[] = [
     modalSubtitle: "Project handovers that show their work, for small teams where people rotate every semester.",
     tags: ["Next.js", "TypeScript", "FastAPI", "Supabase", "PostgreSQL", "Tailwind CSS"],
     modalTags: ["Next.js 15", "React 19", "TypeScript", "Tailwind CSS 4", "Python 3.11", "FastAPI", "Supabase Auth", "PostgreSQL (row-level security)", "Playwright", "pytest", "Render", "GitHub Actions"],
-    imageSrc: contImg7,
+    imageSrc: contImg9,
     problem: "When someone leaves a project, what they know sits in the repo, chat, notes and issues, and half of it disagrees with the rest. The README says Render while newer commits configure Vercel. The person who takes over cannot tell which is true.",
     solution: "Continuum builds the current state of a project from those sources. Each statement in the handover cites its source and carries an evidence state. It asks the person who is leaving only about the gaps the evidence cannot fill. The backend is a small explicit FastAPI pipeline with no agent framework, and a plain rules mode takes over if the AI is unavailable.",
     features: [
@@ -416,8 +445,8 @@ const PROJECTS: Project[] = [
     ],
     githubUrl: "https://github.com/PawanBhandari03/Continuum",
     liveUrl: "https://continuum-web-kodb.onrender.com",
-    snapshots: [contImg7, contImg1, contImg2, contImg3, contImg4, contImg5, contImg6, contImg8],
-    architectureImg: contImg7
+    snapshots: [contImg9, contImg1, contImg2, contImg3, contImg4, contImg5, contImg6, contImg7, contImg8],
+    architectureImg: contImg9
   },
   {
     id: "17",
@@ -445,8 +474,9 @@ const PROJECTS: Project[] = [
     ],
     githubUrl: "https://github.com/PawanBhandari03/Hisaab-AI",
     liveUrl: "https://hisabai-oiap.onrender.com",
-    snapshots: [hisaabImg1],
-    architectureImg: hisaabImg1
+    videoUrl: "https://youtu.be/bjVzjrCZBMA",
+    snapshots: [hisaabImg1, hisaabImg2, hisaabImg3, hisaabImg4, hisaabImg5],
+    architectureImg: hisaabImg2
   },
   {
     id: "18",
@@ -474,8 +504,8 @@ const PROJECTS: Project[] = [
     ],
     githubUrl: "https://github.com/PawanBhandari03/TeamUp-Hack4Hack",
     liveUrl: "https://teamup-three-tau.vercel.app",
-    snapshots: [teamImg1],
-    architectureImg: teamImg1
+    snapshots: [teamImg1, teamImg2, teamImg3, teamImg4, teamImg5, teamImg6],
+    architectureImg: teamImg2
   },
   {
     id: "02",
@@ -502,7 +532,7 @@ const PROJECTS: Project[] = [
       "31 automated backend tests cover the eligibility engine, the scheme store, the re-check job and WhatsApp reply formatting"
     ],
     githubUrl: "https://github.com/PawanBhandari03/BharatSahayak-V2",
-    snapshots: [bharatImg2, bharatImg3, bharatImg4, bharatImg5, bharatImg6, bharatImg7],
+    snapshots: [bharatImg1, bharatImg2, bharatImg3, bharatImg4, bharatImg5],
     architectureImg: bharatImg1
   },
   {
@@ -673,6 +703,60 @@ const PROJECTS: Project[] = [
     liveUrl: "https://movie-website-paw-wszk.vercel.app",
     snapshots: [movieImg1, movieImg3, movieImg7, movieImg4, movieImg5, movieImg6],
     architectureImg: movieImg1
+  },
+  {
+    id: "19",
+    onlyInFilters: true,
+    categories: ["Full Stack", "Backend", "Java/Spring Boot"],
+    displayCategory: "JAVA · BACKEND",
+    title: "Task Manager App",
+    shortDesc: "Full-stack task manager with a Spring Boot REST API, a React TypeScript frontend, task lists with priority and status, and Docker setup.",
+    modalSubtitle: "Task lists and tasks with priority and status tracking, on a Spring Boot REST API with a TypeScript frontend.",
+    tags: ["Java", "Spring Boot", "React", "TypeScript", "PostgreSQL", "Docker"],
+    modalTags: ["Java", "Spring Boot", "Spring MVC", "Spring Data JPA", "PostgreSQL", "React", "TypeScript", "Tailwind CSS", "Docker", "Maven"],
+    imageSrc: taskImg1,
+    problem: "Keeping track of tasks across several projects gets messy without structure. Basic to-do apps usually have no task lists, no priorities and no clear status for each task.",
+    solution: "Built a Spring Boot REST API and a React TypeScript frontend. Tasks live inside task lists, and each task has a priority (High, Medium, Low) and a status (Todo, In Progress, Done). The backend and frontend each come with Docker files for easy setup.",
+    features: [
+      "A layered Spring Boot API with controllers, services, repositories and DTOs",
+      "Task lists that hold tasks, each with a priority and a status",
+      "A React TypeScript frontend with screens to create, update and manage lists and tasks",
+      "A global exception handler for consistent API errors, and docker-compose files for local setup"
+    ],
+    outcomes: [
+      "Built a clean REST API with DTOs, entity mapping and central error handling",
+      "Connected a Spring Boot backend to a React TypeScript frontend with a proper domain model",
+      "Packaged both parts with Docker and docker-compose"
+    ],
+    githubUrl: "https://github.com/PawanBhandari03/Task-Manger-App",
+    snapshots: [taskImg1, taskImg2, taskImg3, taskImg4, taskImg5],
+    architectureImg: taskImg1
+  },
+  {
+    id: "20",
+    onlyInFilters: true,
+    categories: ["Web App"],
+    title: "News Magazine",
+    shortDesc: "News reading site with category filters and live article previews, built with React and a News API.",
+    tags: ["React", "JavaScript", "News API", "Vite", "CSS"],
+    imageSrc: newsImg1,
+    problem: "Keeping up with several topics means jumping between many news sites. There was no single clean page to browse news by category.",
+    solution: "Built a React news magazine that pulls live articles from a News API. You can filter by category and open the full article on the original source.",
+    features: [
+      "Category filters for Technology, Business, Health, Science, Sports and Entertainment",
+      "Live article fetching from a News API",
+      "A magazine-style card grid with images, headlines and descriptions",
+      "Read More links that open the original article"
+    ],
+    outcomes: [
+      "A working live news feed with no backend",
+      "Instant switching between categories",
+      "A responsive grid layout that is easy to read"
+    ],
+    githubUrl: "https://github.com/PawanBhandari03/news-mag",
+    liveUrl: "https://news-mag-rust.vercel.app",
+    snapshots: [newsImg1, newsImg2, newsImg5, newsImg3, newsImg4],
+    architectureImg: newsImg1
   }
 ];
 
@@ -1248,6 +1332,18 @@ export default function FeaturedProjects() {
                       <a href={selectedProject.pptUrl} target="_blank" rel="noopener noreferrer" className="px-6 py-2.5 rounded-lg font-bold text-[14px] bg-orange-500 hover:bg-orange-400 text-white transition-all flex items-center gap-2 shadow-[0_0_20px_rgba(249,115,22,0.3)]">
                         <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M7 12l3-3 3 3 4-4M8 21l4-4 4 4M3 4h18M4 4h16v12a1 1 0 01-1 1H5a1 1 0 01-1-1V4z" /></svg>
                         View PPT
+                      </a>
+                    )}
+                    {selectedProject.videoUrl && (
+                      <a href={selectedProject.videoUrl} target="_blank" rel="noopener noreferrer" className="px-6 py-2.5 rounded-lg font-bold text-[14px] bg-red-600 hover:bg-red-500 text-white transition-all flex items-center gap-2 shadow-[0_0_20px_rgba(220,38,38,0.3)]">
+                        <svg className="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z" /></svg>
+                        Watch Demo Video
+                      </a>
+                    )}
+                    {selectedProject.blogUrl && (
+                      <a href={selectedProject.blogUrl} target="_blank" rel="noopener noreferrer" className="px-6 py-2.5 rounded-lg font-bold text-[14px] bg-slate-800 hover:bg-slate-700 text-white transition-all flex items-center gap-2 shadow-[0_0_20px_rgba(30,41,59,0.3)]">
+                        <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 20H5a2 2 0 01-2-2V6a2 2 0 012-2h10a2 2 0 012 2v1m2 13a2 2 0 01-2-2V7m2 13a2 2 0 002-2V9a2 2 0 00-2-2h-2m-4-3H9M7 16h6M7 8h6v4H7V8z" /></svg>
+                        Read the Blog
                       </a>
                     )}
                   </div>

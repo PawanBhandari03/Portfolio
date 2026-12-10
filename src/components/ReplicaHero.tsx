@@ -26,17 +26,6 @@ export default function ReplicaHero() {
             animate={{ opacity: 1, x: 0 }}
             transition={{ duration: 0.7 }}
           >
-            {/* Open to Work pill — green dot pulses */}
-            <motion.div
-              className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full border border-emerald-500/30 bg-emerald-500/10 w-fit"
-              initial={{ opacity: 0, y: -10 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.5, delay: 0.1 }}
-            >
-              <span className="pulse-dot w-2.5 h-2.5 rounded-full bg-emerald-400 shadow-[0_0_8px_rgba(52,211,153,0.6)]" />
-              <span className="text-sm font-medium text-emerald-400 tracking-wide">Available For Engineering Roles</span>
-            </motion.div>
-
             {/* Main heading — "Hi, I'm" fades in, then name words stagger */}
             <h1 className="text-[36px] md:text-5xl lg:text-6xl font-bold tracking-tight leading-tight">
               <motion.span

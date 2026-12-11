@@ -127,7 +127,7 @@ const INTENTS: Intent[] = [
   {
     name: 'crossroads',
     keywords: [/(crossroads|cross roads|smartspectra|presage|pulse|heart rate|electron)/],
-    reply: "CrossRoads is a Windows desktop app for hard choices. While you picture each of two options, twice in an A, B, B, A order, it reads your pulse and blinks through the webcam with the Presage SmartSpectra SDK, then shows where your body reacted. It only names a calmer option when both rounds agree, and it never saves or uploads video. It's built with Electron and JavaScript. I wrote a dev.to post about it and made a demo video too."
+    reply: "CrossRoads is a Windows desktop app for hard choices. While you picture each of two options, twice in an A, B, B, A order, it reads your pulse and blinks through the webcam with the Presage SmartSpectra SDK, then shows where your body reacted. It only names a calmer option when both rounds agree, and it never saves or uploads video. It's built with Electron and JavaScript. It won the Presage SmartSpectra SDK Challenge on DEV, with a $300 prize and the DEV winner badge. I wrote a dev.to post about it and made a demo video too."
   },
   {
     name: 'citewarden',
@@ -162,12 +162,12 @@ const INTENTS: Intent[] = [
   {
     name: 'projects',
     keywords: [/\b(project|projects|built|build|made|portfolio|work|works|showcase|apps?|applications?)\b/],
-    reply: "I've built more than 15 projects. Highlights are EcoBounty (Techathon 3.0 winner), ARGUS (2nd place at the DataOps Innovation Hackathon 2026), Broadsheet (3rd place at DogFood 2026), CrossRoads, PawEvents, Citewarden, AgriGuard, Continuum, Hisaab-AI, TeamUp, BharatSahayak and The Chameleon. There are more under the Java, Security and AI/ML filters, like Voyago and BlogNest. Ask me about any of them, or scroll to the Projects section."
+    reply: "I've built more than 15 projects. Highlights are EcoBounty (Techathon 3.0 winner), ARGUS (2nd place at the DataOps Innovation Hackathon 2026), Broadsheet (3rd place at DogFood 2026), CrossRoads (winner of the Presage SmartSpectra SDK Challenge), PawEvents, Citewarden, AgriGuard, Continuum, Hisaab-AI, TeamUp, BharatSahayak and The Chameleon. There are more under the Java, Security and AI/ML filters, like Voyago and BlogNest. Ask me about any of them, or scroll to the Projects section."
   },
   {
     name: 'achievements',
     keywords: [/\b(achievement|achievements|award|awards|win|won|winner|hackathon|hackathons|techathon|pandora|rift|prize|trophy|rank)/],
-    reply: "I'm a 4x hackathon winner. I won Best Solution at Techathon 3.0 (Feb 2026) among 500+ teams and 1,600+ participants, took Best Solution at the Pandora Hackathon (Feb 2026) at BSIOTR JSPM, placed 2nd at the DataOps Innovation Hackathon 2026 with ARGUS and won a ₹10,000 prize, and placed 3rd out of 194 entries at DogFood 2026 (Sept 2026) with Broadsheet. I also finished in the Top 11 at RIFT Hackathon 2026 (July 2026). You can see the certificates on the Achievements page."
+    reply: "I'm a 5x hackathon winner. I won Best Solution at Techathon 3.0 (Feb 2026) among 500+ teams and 1,600+ participants, took Best Solution at the Pandora Hackathon (Feb 2026) at BSIOTR JSPM, won the Presage SmartSpectra SDK Challenge on DEV (Dec 2026) with CrossRoads, one of 10 winners, with a $300 prize and the DEV winner badge, placed 2nd at the DataOps Innovation Hackathon 2026 with ARGUS and won a ₹10,000 prize, and placed 3rd out of 194 entries at DogFood 2026 (Sept 2026) with Broadsheet. I also finished in the Top 11 at RIFT Hackathon 2026 (July 2026). You can see the certificates on the Achievements page."
   },
   {
     name: 'certifications',
@@ -227,7 +227,7 @@ const INTENTS: Intent[] = [
   {
     name: 'about',
     keywords: [/\b(about|who|introduce|yourself|bio|background|profile|summary|pawan|bhandari)\b/],
-    reply: "I'm Pawan Singh Bhandari, a Full Stack Developer from Pune, India. I'm a Computer Engineering student (2023-2027, CGPA 8.6) and a 4x hackathon winner, building React frontends with Java Spring Boot backends and integrating AI and third-party APIs."
+    reply: "I'm Pawan Singh Bhandari, a Full Stack Developer from Pune, India. I'm a Computer Engineering student (2023-2027, CGPA 8.6) and a 5x hackathon winner, building React frontends with Java Spring Boot backends and integrating AI and third-party APIs."
   }
 ];
 

@@ -8,6 +8,7 @@ import udemyCert from '../assets/Course certificate/udemy.png';
 import riftImg from '../assets/rift_Hackathon.jpeg';
 import dogfoodImg from '../assets/DogFood2026_Certificate.png';
 import argusCertImg from '../assets/Argus/WhatsApp Image 2026-12-08 at 8.40.07 AM.jpeg';
+import presageBadgeImg from '../assets/CrossRoads/dev-badge-hd.png';
 
 // Icons
 const ArrowLeft = () => (
@@ -120,9 +121,42 @@ export default function AchievementsPage({ onBack }: Props) {
             </div>
         </motion.div>
 
-        {/* Card 1c - Wide Card (DataOps Innovation Hackathon 2026) */}
+        {/* Card 0 - Wide Card (Presage SmartSpectra SDK Challenge, DEV winner badge) */}
         <motion.div
             initial={{ opacity: 0, x: -50 }}
+            whileInView={{ opacity: 1, x: 0 }}
+            viewport={{ once: true, margin: "-50px" }}
+            transition={{ duration: 0.6, delay: 0.1 }}
+            className="flex flex-col md:flex-row items-stretch gap-6 md:gap-10 rounded-[32px] p-6 md:p-8 shadow-2xl backdrop-blur-md relative"
+            style={{ backgroundColor: 'var(--card-bg)', border: '1px solid rgba(255,215,0,0.3)', boxShadow: '0 0 20px rgba(255,215,0,0.3)' }}
+        >
+            <div
+              className="w-full md:w-1/2 flex items-center justify-center rounded-[24px] overflow-hidden shadow-inner trophy-float relative cursor-pointer"
+              role="button"
+              style={{ background: 'radial-gradient(circle at 50% 38%, rgba(251,191,36,0.55) 0%, rgba(139,92,246,0.55) 48%, #1e1b4b 100%)' }}
+              onClick={() => setSelectedCert(presageBadgeImg)}
+            >
+                <img src={presageBadgeImg} loading="lazy" decoding="async" alt="Presage SmartSpectra SDK Challenge Winner badge on DEV" className="w-full h-[300px] md:h-[450px] object-contain p-5 md:p-8 hover:scale-105 transition-transform duration-700 ease-in-out" style={{ filter: 'drop-shadow(0 12px 30px rgba(0,0,0,0.45))' }} />
+                <span className="absolute bottom-4 left-1/2 -translate-x-1/2 px-4 py-1.5 rounded-full bg-black/55 backdrop-blur-sm text-white text-[11px] font-bold tracking-widest uppercase whitespace-nowrap">
+                    DEV Winner Badge
+                </span>
+            </div>
+            <div className="w-full md:w-1/2 py-4 md:py-8 flex flex-col justify-center">
+                <h2 className="text-3xl md:text-4xl font-extrabold mb-5 leading-tight flex flex-wrap items-center gap-3" style={{ color: 'var(--text-primary)' }}>Winner — Presage SmartSpectra SDK Challenge</h2>
+                <p className="text-base md:text-lg leading-relaxed mb-8 opacity-90" style={{ color: 'var(--text-secondary)' }}>
+                    Named one of 10 winners of the Presage SmartSpectra SDK Challenge on DEV (announced 10 Dec 2026). Built CrossRoads, a desktop app that reads your pulse through the webcam while you picture two options, and compares them in a mirrored A, B, B, A order. Received the exclusive DEV winner badge and a $300 prize.
+                </p>
+                <div className="mt-auto flex">
+                    <span className="inline-flex items-center justify-center px-6 py-2.5 rounded-full text-sm font-bold border shadow-sm tracking-wide badge-shimmer" style={{ backgroundColor: 'var(--tag-bg)', color: 'var(--text-primary)', borderColor: 'var(--border-color)' }}>
+                        Presage SmartSpectra SDK Challenge · Dec 2026 · $300 Prize
+                    </span>
+                </div>
+            </div>
+        </motion.div>
+
+        {/* Card 1c - Wide Card (DataOps Innovation Hackathon 2026) */}
+        <motion.div
+            initial={{ opacity: 0, x: 50 }}
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true, margin: "-50px" }}
             transition={{ duration: 0.6, delay: 0.1 }}

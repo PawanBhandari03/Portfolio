@@ -24,10 +24,10 @@ function pageFromPath(pathname: string): Page {
   return 'home';
 }
 
-const HOME_DESCRIPTION = 'Pawan Bhandari (Pawan Singh Bhandari), Full Stack Developer from Pune. Java, Spring Boot and React projects, 4x hackathon winner, blog and ways to get in touch.';
+const HOME_DESCRIPTION = 'Pawan Bhandari (Pawan Singh Bhandari), Full Stack Developer from Pune. Java, Spring Boot and React projects, 5x hackathon winner, blog and ways to get in touch.';
 const PAGE_META: Partial<Record<Page, { title: string; description: string }>> = {
   home: { title: 'Pawan Bhandari | Full Stack Developer, Pune', description: HOME_DESCRIPTION },
-  achievements: { title: 'Achievements | Pawan Bhandari', description: 'Hackathon wins and certifications of Pawan Bhandari: Best Solution at Techathon 3.0 and Pandora, 2nd place at the DataOps Innovation Hackathon 2026, 3rd place at DogFood 2026 and Top 11 at RIFT 2026.' },
+  achievements: { title: 'Achievements | Pawan Bhandari', description: 'Hackathon wins and certifications of Pawan Bhandari: Best Solution at Techathon 3.0 and Pandora, winner of the Presage SmartSpectra SDK Challenge, 2nd place at the DataOps Innovation Hackathon 2026, 3rd place at DogFood 2026 and Top 11 at RIFT 2026.' },
   blogs: { title: 'Blog | Pawan Bhandari', description: 'Build logs and hackathon write-ups by Pawan Bhandari, a full stack developer from Pune.' },
   guestbook: { title: 'Guestbook | Pawan Bhandari', description: HOME_DESCRIPTION },
   mylinks: { title: 'Contact | Pawan Bhandari', description: HOME_DESCRIPTION }

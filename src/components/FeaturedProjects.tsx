@@ -116,6 +116,7 @@ import crossImg6 from '../assets/CrossRoads/07-results-moments.png';
 import crossImg7 from '../assets/CrossRoads/08-results-numbers.png';
 import crossImg8 from '../assets/CrossRoads/09-dark-mode.png';
 import crossImg9 from '../assets/CrossRoads/10-my-decisions.png';
+import crossBadge from '../assets/CrossRoads/dev-badge-hd.png';
 
 // Citewarden Images
 import citeImg1 from '../assets/Citewarden/dashboard-control-room.png';
@@ -197,6 +198,7 @@ interface Project {
   onlyInFilters?: boolean;
   highlights?: { icon: 'trophy' | 'users' | 'clock'; text: string }[];
   collage?: string[];
+  collageFirstContain?: boolean;
 }
 
 const PROJECTS: Project[] = [
@@ -228,9 +230,47 @@ const PROJECTS: Project[] = [
     featured: true,
     collage: ['/Techathon.jpeg', ecoImg1, ecoImg2],
     highlights: [
-      { icon: 'trophy', text: 'Winner — Best Solution Award, Techathon 3.0' },
+      { icon: 'trophy', text: 'Winner — Best Solution Award, Techathon 3.0, ₹10,000 prize' },
       { icon: 'users', text: 'Chosen from 500+ teams and 1,600+ participants' },
       { icon: 'clock', text: 'Complete product built in a 24-hour hackathon' }
+    ]
+  },
+  {
+    id: "13",
+    categories: ["Full Stack", "Web App"],
+    displayCategory: "DESKTOP APP · WELLNESS",
+    title: "CrossRoads",
+    shortDesc: "Desktop app for hard choices. It reads your pulse through the webcam while you picture each of two options, then shows where your body reacted.",
+    modalSubtitle: "A mirror for a decision, not a verdict. Your pulse and blinks are measured while you imagine each option twice.",
+    tags: ["Electron", "JavaScript", "Presage SmartSpectra SDK", "GitHub Actions"],
+    modalTags: ["Electron 45", "JavaScript", "Presage SmartSpectra SDK 3.5", "Node.js", "GitHub Actions", "Windows installer"],
+    imageSrc: crossImg1,
+    problem: "When you are stuck between two options, thinking in circles rarely helps. A body reaction can be a useful second input, but a single reading is easy to misread. Pulse drifts over a few minutes, so a simple before and after comparison gives a false answer.",
+    solution: "CrossRoads guides you through short scenes for each option, twice, in a mirrored order (A, B, B, A), while the Presage SmartSpectra SDK reads your pulse from the camera. It compares the two options with each other, not with a calm baseline, and only names a calmer option when both rounds agree. Otherwise it says there is no clear winner.",
+    features: [
+      "A four minute session with a camera check first, a live pulse line and a prompt every 10 seconds to help you picture the option",
+      "A results screen with a pulse chart, the moments your body reacted, per-visit numbers and reflection questions",
+      "My decisions keeps every check on your own computer, so you can later compare what you chose with what your body showed",
+      "A sample you can try with no camera and no API key, which replays a real recorded session"
+    ],
+    outcomes: [
+      "Tested against its own mistakes: a tea versus coffee control first produced a fake difference, which led to the A, B, B, A design. Across seven sessions it named a calmer option twice and said no clear winner five times",
+      "Never saves or uploads video. It stores only the two options, timings and numbers, locally, with a delete-everything button",
+      "Packaged as a Windows installer and portable build, with tests running in GitHub Actions"
+    ],
+    githubUrl: "https://github.com/PawanBhandari03/smartspectra-challenge",
+    liveUrl: "https://github.com/PawanBhandari03/smartspectra-challenge/releases/latest",
+    liveUrlText: "Download for Windows",
+    videoUrl: "https://youtu.be/LcIS7BVOTJ0",
+    blogUrl: "https://dev.to/pawan003/crossroads-a-mirror-not-a-verdict-exploring-difficult-decisions-with-smartspectra-2pck",
+    snapshots: [crossImg4, crossImg2, crossImg3, crossImg1, crossImg5, crossImg6, crossImg7, crossImg8, crossImg9],
+    architectureImg: crossImg1,
+    featured: true,
+    collage: [crossBadge, crossImg4, crossImg3],
+    collageFirstContain: true,
+    highlights: [
+      { icon: 'trophy', text: 'Winner — Presage SmartSpectra SDK Challenge on DEV, $300 prize' },
+      { icon: 'users', text: 'One of 10 winners, with an exclusive DEV winner badge' }
     ]
   },
   {
@@ -299,40 +339,9 @@ const PROJECTS: Project[] = [
     featured: true,
     collage: [argusCert, argusImg2, argusImg1],
     highlights: [
-      { icon: 'trophy', text: '2nd Place, DataOps Innovation Hackathon 2026' },
+      { icon: 'trophy', text: '2nd Place, DataOps Innovation Hackathon 2026, ₹10,000 prize' },
       { icon: 'clock', text: '42-hour build, judged across 4 rounds' }
     ]
-  },
-  {
-    id: "13",
-    categories: ["Full Stack", "Web App"],
-    displayCategory: "DESKTOP APP · WELLNESS",
-    title: "CrossRoads",
-    shortDesc: "Desktop app for hard choices. It reads your pulse through the webcam while you picture each of two options, then shows where your body reacted.",
-    modalSubtitle: "A mirror for a decision, not a verdict. Your pulse and blinks are measured while you imagine each option twice.",
-    tags: ["Electron", "JavaScript", "Presage SmartSpectra SDK", "GitHub Actions"],
-    modalTags: ["Electron 45", "JavaScript", "Presage SmartSpectra SDK 3.5", "Node.js", "GitHub Actions", "Windows installer"],
-    imageSrc: crossImg1,
-    problem: "When you are stuck between two options, thinking in circles rarely helps. A body reaction can be a useful second input, but a single reading is easy to misread. Pulse drifts over a few minutes, so a simple before and after comparison gives a false answer.",
-    solution: "CrossRoads guides you through short scenes for each option, twice, in a mirrored order (A, B, B, A), while the Presage SmartSpectra SDK reads your pulse from the camera. It compares the two options with each other, not with a calm baseline, and only names a calmer option when both rounds agree. Otherwise it says there is no clear winner.",
-    features: [
-      "A four minute session with a camera check first, a live pulse line and a prompt every 10 seconds to help you picture the option",
-      "A results screen with a pulse chart, the moments your body reacted, per-visit numbers and reflection questions",
-      "My decisions keeps every check on your own computer, so you can later compare what you chose with what your body showed",
-      "A sample you can try with no camera and no API key, which replays a real recorded session"
-    ],
-    outcomes: [
-      "Tested against its own mistakes: a tea versus coffee control first produced a fake difference, which led to the A, B, B, A design. Across seven sessions it named a calmer option twice and said no clear winner five times",
-      "Never saves or uploads video. It stores only the two options, timings and numbers, locally, with a delete-everything button",
-      "Packaged as a Windows installer and portable build, with tests running in GitHub Actions"
-    ],
-    githubUrl: "https://github.com/PawanBhandari03/smartspectra-challenge",
-    liveUrl: "https://github.com/PawanBhandari03/smartspectra-challenge/releases/latest",
-    liveUrlText: "Download for Windows",
-    videoUrl: "https://youtu.be/LcIS7BVOTJ0",
-    blogUrl: "https://dev.to/pawan003/crossroads-a-mirror-not-a-verdict-exploring-difficult-decisions-with-smartspectra-2pck",
-    snapshots: [crossImg4, crossImg2, crossImg3, crossImg1, crossImg5, crossImg6, crossImg7, crossImg8, crossImg9],
-    architectureImg: crossImg1
   },
   {
     id: "04",
@@ -567,7 +576,6 @@ const PROJECTS: Project[] = [
   },
   {
     id: "11",
-    onlyInFilters: true,
     categories: ["Full Stack", "Backend", "Java/Spring Boot"],
     displayCategory: "FULL STACK · TRAVEL PLATFORM",
     title: "Voyago",
@@ -908,9 +916,9 @@ export default function FeaturedProjects() {
               <div
                 key={i}
                 className={`relative overflow-hidden rounded-[18px] ${i === 0 ? 'row-span-2' : ''}`}
-                style={{ backgroundColor: 'var(--image-placeholder)' }}
+                style={{ backgroundColor: i === 0 && featuredProject.collageFirstContain ? '#ffffff' : 'var(--image-placeholder)' }}
               >
-                <img src={img} loading="lazy" decoding="async" alt={`${featuredProject.title} screenshot ${i + 1}`} className={`w-full h-full object-cover ${i === 0 ? 'object-center' : 'object-top'} transition-transform duration-500 group-hover:scale-105`} />
+                <img src={img} loading="lazy" decoding="async" alt={`${featuredProject.title} screenshot ${i + 1}`} className={`w-full h-full ${i === 0 && featuredProject.collageFirstContain ? 'object-contain p-2' : 'object-cover'} ${i === 0 ? 'object-center' : 'object-top'} transition-transform duration-500 group-hover:scale-105`} />
                 {i === 2 && (
                   <span className="absolute bottom-3 right-3 flex items-center gap-2 px-3 py-1.5 rounded-full bg-black/60 backdrop-blur-sm text-white text-[11px] font-bold tracking-widest uppercase">
                     <svg className="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}><path strokeLinecap="round" strokeLinejoin="round" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z" /></svg>

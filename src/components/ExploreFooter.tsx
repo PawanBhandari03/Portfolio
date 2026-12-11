@@ -6,6 +6,7 @@ import logoImg from '../assets/logo.png';
 import dogfoodImg from '../assets/DogFood2026_Certificate.png';
 import pandoraImg from '../assets/Pandora.png';
 import argusImg from '../assets/Argus/WhatsApp Image 2026-12-08 at 8.40.07 AM.jpeg';
+import presageBadgeImg from '../assets/CrossRoads/dev-badge-hd.png';
 
 type Page = 'home' | 'achievements' | 'mylinks' | 'guestbook';
 
@@ -34,6 +35,16 @@ const WINS = [
     big: '$350',
     name: 'DogFood 2026',
     sub: 'Ranked 3rd out of 194 entries with Broadsheet, a hackathon judging platform, scoring 4.428 out of 5.'
+  },
+  {
+    key: 'smartspectra',
+    short: 'SmartSpectra',
+    image: presageBadgeImg,
+    fit: 'contain' as const,
+    label: 'Winner · DEV Challenge',
+    big: '$300',
+    name: 'Presage SmartSpectra SDK Challenge',
+    sub: 'Won with CrossRoads, a desktop app that reads your pulse through the webcam to compare two options. One of 10 winners, awarded the DEV winner badge.'
   },
   {
     key: 'argus',
@@ -139,7 +150,7 @@ export default function ExploreFooter({ onNavigate }: ExploreFooterProps) {
                 Achievements
               </h3>
               <span className="hidden sm:inline text-[11px] font-bold tracking-widest uppercase px-3 py-1 rounded-full border border-slate-300 dark:border-white/10 text-slate-500 dark:text-slate-400">
-                4× hackathon winner
+                5× hackathon winner
               </span>
             </div>
 
@@ -185,7 +196,7 @@ export default function ExploreFooter({ onNavigate }: ExploreFooterProps) {
               </div>
             </div>
 
-            <div className="grid grid-cols-2 sm:grid-cols-4 gap-2.5" role="tablist" aria-label="Choose an achievement">
+            <div className="grid grid-cols-3 sm:grid-cols-5 gap-2.5" role="tablist" aria-label="Choose an achievement">
               {WINS.map((w, i) => (
                 <button
                   key={w.key}

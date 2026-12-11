@@ -48,7 +48,7 @@ const HOVER_CARDS = [
   {
     title: 'COMPETITIONS',
     align: 'text-center',
-    desc: '4x Hackathon Winner: Best Solution at Techathon 3.0 and Pandora, 2nd place at the DataOps Innovation Hackathon 2026, and 3rd place at DogFood 2026. Also Top 11 at RIFT 2026. I build full projects under time pressure and work well in a team.'
+    desc: '5x Hackathon Winner: Best Solution at Techathon 3.0 and Pandora, winner of the Presage SmartSpectra SDK Challenge, 2nd place at the DataOps Innovation Hackathon 2026, and 3rd place at DogFood 2026. Also Top 11 at RIFT 2026. I build full projects under time pressure and work well in a team.'
   },
   {
     title: 'VISION',
